@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-darkBg text-white;
+}
+
+.container {
+  @apply max-w-7xl;
+}
+
+.swiper-button-prev,
+.swiper-button-next {
+  @apply text-neonCyan;
+}
+
+.swiper-pagination-bullet-active {
+  @apply bg-neonMagenta;
+}
